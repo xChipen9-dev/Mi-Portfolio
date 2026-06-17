@@ -1,0 +1,47 @@
+<header class="site-header">
+  <nav class="navbar">
+    <div class="nav-left">
+      <a routerLink="/home" class="logo" (click)="closeMenu()">
+        <span class="logo-dot"></span>
+        <span class="logo-text">Antonio Iglesias</span>
+        <span class="logo-tag">Full Stack Dev</span>
+      </a>
+    </div>
+
+    <button class="nav-toggle" (click)="toggleMenu()" aria-label="Abrir menú">
+      <span [class.open]="isMenuOpen"></span>
+    </button>
+
+    <ul class="nav-links" [class.open]="isMenuOpen">
+      <li>
+        <a routerLink="/home"
+           routerLinkActive="active"
+           [routerLinkActiveOptions]="{ exact: true }"
+           (click)="closeMenu()">
+          Inicio
+        </a>
+      </li>
+      <li>
+        <a routerLink="/about"
+           routerLinkActive="active"
+           (click)="closeMenu()">
+          Sobre mí
+        </a>
+      </li>
+      <li>
+        <a routerLink="/projects"
+           routerLinkActive="active"
+           (click)="closeMenu()">
+          Proyectos
+        </a>
+      </li>
+      <li>
+        <a routerLink="/contact"
+           routerLinkActive="active"
+           (click)="closeMenu()">
+          Contacto
+        </a>
+      </li>
+    </ul>
+  </nav>
+</header>

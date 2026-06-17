@@ -1,0 +1,42 @@
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.projects-grid .card img {
+  border-radius: 0.9rem;
+  margin-bottom: 0.75rem;
+}
+
+.projects-grid h3 {
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.projects-grid p {
+  font-size: 0.85rem;
+  color: #cbd5f5;
+  margin-bottom: 0.8rem;
+}
+
+.projects-grid a {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #38bdf8;
+}
+
+.projects-grid a:hover {
+  text-decoration: underline;
+}
+
+.card img {
+  width: 100%;
+  height: 280px;     
+  object-fit: cover;  
+  border-radius: 10px; 
+  margin-bottom: 10px;
+  background-color: #1a1a1a; 
+}
+

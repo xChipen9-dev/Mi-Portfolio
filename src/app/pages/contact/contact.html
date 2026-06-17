@@ -1,0 +1,24 @@
+<h2 class="section-title">Contacto</h2>
+<p class="section-subtitle">
+  Cuéntame en qué puedo ayudarte o qué tipo de perfil estás buscando.
+</p>
+
+<form [formGroup]="form" (ngSubmit)="submit()">
+
+  <input type="text" placeholder="Nombre" formControlName="nombre">
+  <div class="error" *ngIf="form.get('nombre')?.invalid && form.get('nombre')?.touched">
+    Campo obligatorio.
+  </div>
+
+  <input type="email" placeholder="Email" formControlName="email">
+  <div class="error" *ngIf="form.get('email')?.invalid && form.get('email')?.touched">
+    Email inválido.
+  </div>
+
+  <textarea placeholder="Mensaje" formControlName="mensaje"></textarea>
+  <div class="error" *ngIf="form.get('mensaje')?.invalid && form.get('mensaje')?.touched">
+    Campo obligatorio.
+  </div>
+
+  <button type="submit" class="btn" [disabled]="form.invalid">Enviar</button>
+</form>

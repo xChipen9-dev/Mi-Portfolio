@@ -1,0 +1,77 @@
+.about-grid {
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.6fr);
+}
+
+.about-grid > .card:last-child {
+  grid-column: 1 / -1;
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  font-size: 0.85rem;
+}
+
+.skills h4 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #9ca3af;
+  margin-bottom: 0.4rem;
+}
+
+.skills ul {
+  list-style: none;
+  color: #cbd5f5;
+}
+
+.skills li + li {
+  margin-top: 0.25rem;
+}
+
+.about-timeline ul {
+  list-style: none;
+  font-size: 0.85rem;
+  color: #cbd5f5;
+}
+
+.about-timeline li {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.35rem 0;
+  border-left: 2px solid rgba(55, 65, 81, 0.8);
+  padding-left: 0.85rem;
+  position: relative;
+}
+
+.about-timeline li::before {
+  content: '';
+  position: absolute;
+  left: -6px;
+  top: 9px;
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: radial-gradient(circle, #22c55e, #38bdf8);
+}
+
+.about-timeline .year {
+  font-weight: 600;
+  color: #e5e7eb;
+  min-width: 80px;
+}
+
+.about-timeline .detail {
+  color: #cbd5f5;
+}
+
+@media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .about-grid > .card:last-child {
+    grid-column: auto;
+  }
+}
